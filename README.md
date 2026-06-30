@@ -38,7 +38,7 @@ O projeto foi otimizado com três técnicas de performance simultâneas: **amost
 ## 🔌 Pinagem
 
 ![Simulation](circuit_image/image_simulator.png)  
-![Physical Circuit](circuit_images/Circuito_real.jpeg)
+![Physical Circuit](circuit_image/Circuito_real.jpeg)
 
 **Potenciômetro de Temperatura (A0):**
 - Pino central → A0
